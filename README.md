@@ -14,9 +14,10 @@
 
 ## About
 
-- AI를 활용해 빠르게 만들고, 배포한 뒤에는 데이터를 보며 끝까지 고칩니다.
-- 웹과 앱, 서버리스 백엔드까지 직접 다뤄 혼자 만든 서비스를 4,500명이 쓰게 만들었습니다.
-- 지금은 **SK SKALA 4기 AI 서비스 개발 과정**에서 LangGraph·RAG 기반 에이전트를 만들고 있습니다.
+- **AI 코딩 도구(Claude Code)로 빠르게 만들고**, 무엇을 만들지와 결과가 맞는지는 직접 판단합니다.
+- 만든 것은 끝까지 내놓습니다. 혼자 만든 웹 서비스는 **약 4,500명**이 썼고, 앱 **3개를 Google Play에 정식 출시**했습니다(팀 프로젝트 1개 포함).
+- 출시 뒤에는 직접 매일 쓰고 데이터를 보며 계속 고칩니다.
+- 지금은 **SK SKALA 4기 AI 서비스 개발 과정**에서 현업 멘토링 팀 프로젝트의 백엔드 파트 리드로, LLM이 쓴 보고서를 근거로 검증하는 서비스를 만들고 있습니다.
 
 ## Featured Projects
 
@@ -45,17 +46,37 @@
 <td>
 
 ### PinTodo · 완료할 때까지 사라지지 않는 할 일 알림
-`개인` `1인 기획·개발·배포·홍보` · 2026.10 — 운영 중
+`개인` `1인 기획·출시·홍보` `AI로 개발` · 2026.10 — 운영 중
 
-밀어서 지워도 다시 뜨고, [완료]를 눌러야만 사라지는 안드로이드 할 일 앱. 광고·로그인·서버 없이 모든 기능 무료.
+고정 알림까지 밀어서 지워지는 최신 안드로이드에서, 무심코 지운 알림과 함께 할 일을 잊던 불편을 직접 풀려고 만든 앱. 밀어서 지워도 다시 뜨고, [완료]를 눌러야만 사라집니다. 광고·로그인·서버 없이 모든 기능 무료.
 
-> 🏅 **Google Play 정식 출시**(비공개 테스트 통과) · **두 달간 21개 버전 배포** · 인스타그램 게시물 12개·릴스 2편 직접 제작
+> 🏅 **첫 버전부터 약 7주 만에 Google Play 정식 출시**(비공개 테스트 통과) · 출시 전 21번 업데이트 · 인스타그램 게시물 12개·릴스 2편
 
-- Android 14부터 밀어서 지워지는 고정 알림을, 삭제 순간을 감지해 즉시 다시 띄우는 방식으로 다시 고정
-- Android 16이 14일 넘은 알림을 로그만 남기고 무시하는 동작을 찾아, 오래 고정한 할 일이 사라지던 문제 해결
-- 홍보물은 HTML 템플릿과 헤드리스 Chrome으로 자동 렌더링해, 앱이 바뀌어도 같은 틀로 바로 다시 제작
+- 구현은 Claude Code에 맡기고, 매일 직접 쓰며 불편을 찾아 고칠 방향을 정하는 데 집중
+- 직접 쓰다 발견한 문제 해결: Android 16에서 2주 넘게 고정한 할 일이 사라짐, 삼성 기기에서 위젯 갱신 누락
+- 실수에 대비해 넣은 '되돌리기' 알림이 오히려 알림을 늘려 제거. 기능보다 '완료해야만 사라짐'이라는 핵심을 우선
 
 `Kotlin` `Jetpack Compose` `AlarmManager` `RemoteViews 위젯` `JUnit` · [Google Play](https://play.google.com/store/apps/details?id=com.pintodo) · [GitHub](https://github.com/ganglike248/pinTodo)
+
+</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="top"><img src="https://portfoliobyson.netlify.app/images/twogether.png" width="56" alt="우리두리"></td>
+<td>
+
+### 우리두리 · 커플 일정·추억·여행 공유 앱
+`개인` `1인 기획·개발·배포` · 2025.01 — 운영 중
+
+둘이 쓰려고 만든 커플 캘린더를 매일 직접 쓰며 키운 커플 라이프 앱. 공유 캘린더, 기념일 D-day, 추억 타임라인, 여행 플래너, 우리 지도, 봉인 편지함.
+
+> 🏅 **Google Play 정식 출시** · **웹(PWA) · Android · iOS 3개 플랫폼** · 출시 뒤에도 매일 쓰며 v1.2.15까지 개편(커밋 346개)
+
+- 기획부터 Firebase 서버리스 백엔드, 네이티브 앱 빌드, 스토어 출시까지 혼자 담당
+- 실사용 피드백으로 일차별 일정과 예산을 함께 관리하는 여행 기능 추가
+- 출시 뒤 개편에서는 새 기능보다, 매일 쓰며 막히던 기존 화면(여행 탭·캘린더)의 불편을 먼저 해결
+- AI 보안 감사로 찾은, 초대 코드 없이 다른 커플에 합류할 수 있던 구멍을 서버 검증으로 차단
+
+`React 19` `Capacitor 8` `Firebase` `Cloud Functions` `FCM` · [서비스](https://twogether-206fb.web.app/) · [GitHub](https://github.com/ganglike248/Twogether)
 
 </td>
 </tr>
@@ -79,25 +100,6 @@
 </td>
 </tr>
 <tr>
-<td width="72" align="center" valign="top"><img src="https://portfoliobyson.netlify.app/images/twogether.png" width="56" alt="우리두리"></td>
-<td>
-
-### 우리두리 · 커플 일정·추억·여행 공유 앱
-`개인` `1인 기획·개발·배포` · 2025.01 — 운영 중
-
-둘이 쓰려고 만든 커플 캘린더를 매일 직접 쓰며 키운 커플 라이프 앱. 공유 캘린더, 기념일 D-day, 추억 타임라인, 여행 플래너, 버킷리스트, 봉인 편지함.
-
-> 🏅 **Google Play 정식 출시** · **웹(PWA) · Android · iOS 3개 플랫폼** 지원 · 2025.01부터 운영 중
-
-- 기획부터 Firebase 서버리스 백엔드, 네이티브 앱 빌드, 스토어 출시까지 혼자 담당
-- 실사용 피드백으로 일차별 일정과 예산을 함께 관리하는 여행 기능 추가
-- 초대 코드 없이 다른 커플에 합류할 수 있던 보안 구멍을 서버 검증으로 차단
-
-`React 19` `Capacitor 8` `Firebase` `Cloud Functions` `FCM` · [서비스](https://twogether-206fb.web.app/) · [GitHub](https://github.com/ganglike248/Twogether)
-
-</td>
-</tr>
-<tr>
 <td width="72" align="center" valign="top"><img src="https://portfoliobyson.netlify.app/images/moneychat.png" width="56" alt="MoneyChat"></td>
 <td>
 
@@ -106,7 +108,7 @@
 
 "점심 8000"처럼 말하듯 입력하면 AI가 항목·카테고리·금액을 정리하고 소비 피드백을 주는 가계부 챗봇.
 
-> 🏅 **생성형 AI 활용 사례 공모전 최우수상** · **연합 페스티발 AI·DX 부문 우수상** · 수상 뒤에도 2년간 유지보수
+> 🏅 **생성형 AI 활용 사례 공모전 최우수상**(전체 2위) · **연합 페스티발 AI·DX 부문 우수상** · 2024.12 배포 뒤 v2.0.0까지 개편
 
 - 프론트엔드부터 서버, LLM 연동까지 혼자 개발
 - 조회 질문은 AI 대신 앱이 실제 데이터로 답하게 바꿔 금액을 지어내는 문제 차단
@@ -144,7 +146,7 @@ AI 반도체 스타트업 20개사의 문서와 시장 보고서를 RAG로 검�
 | 프로젝트 | 내용 | 성과 | 기간 |
 |---|---|---|---|
 | [새로고침(F5)](https://github.com/ganglike248/Reload_F5) | 폐기물 수거부터 업사이클링 판매까지 잇는 자원 순환 플랫폼. 웹 쇼핑·장바구니·결제·수거 신청 담당 | **캡스톤디자인 우수상 · 학회 논문 은상 · 코드 인사이트 챌린지 우수상** | 2024.09 — 2025.06 · 팀 4인 |
-| [동아리 출석 관리](https://github.com/ganglike248/likelion_att) | 멋쟁이사자처럼 운영 도구. 학교 대표로 시작해 프론트엔드 전체 담당 | **45명 · 9개월 실사용**, 정리 시간 **주 15분 → 5분** | 2025.03 — 2025.12 · 팀 2인 |
+| [동아리 출석 관리](https://github.com/ganglike248/likelion_att) | 멋쟁이사자처럼 운영 도구. 학교 대표로 시작해 프론트엔드 전체 담당 | **45명 · 9개월 실사용**, 세션 출석 체크 **5분 → 2분** | 2025.03 — 2025.12 · 팀 2인 |
 | [쉼표(Comma)](https://github.com/ganglike248/comma) | 문장마다 감정을 색으로 칠하는 AI 일기 앱. 감정 하이라이트 에디터와 AI 피드백 화면 담당 | 2주 해커톤 안에 **데모 완성** | 2025.08 — 2025.09 · 해커톤 4인 |
 | [우리동네 영양사](https://github.com/ganglike248/Nutrihood) | AI 식단 도시락 주간 구독 웹. 첫 팀 프로젝트에서 식단 선택부터 결제까지 주문 흐름 담당 | 1년 뒤 같은 코드를 **직접 리메이크** | 2024.07 — 2024.08 · 해커톤 5인 |
 | [ESS 배터리 수명 예측](https://github.com/ganglike248/ess-battery-project) | 초기 100사이클 데이터로 550사이클을 못 버틸 셀을 미리 골라내는 모델 | 기준선 재보정 시 **정확도 0.44 → 0.90** | 2026.10 · SKALA 개인 |
@@ -156,7 +158,7 @@ AI 반도체 스타트업 20개사의 문서와 시장 보고서를 RAG로 검�
 
 | 분야 | 기술 |
 |---|---|
-| Frontend | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
+| Frontend · App | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
 | AI | ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/RAG_(FAISS)-0467DF?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) |
 | Backend · Infra | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Cloud Functions](https://img.shields.io/badge/Cloud_Functions-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) |
 | Analytics | ![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white) ![Firebase Analytics](https://img.shields.io/badge/Firebase_Analytics-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
