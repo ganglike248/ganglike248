@@ -1,139 +1,135 @@
 <div align="center">
 
-# 손경락 · SON KYEONGRAK
+# 손경락 · Son Kyeongrak
+
+### 직접 겪은 불편을 AI로 빠르게 만들고, 출시해서, 실제로 쓰이게 합니다.
 
 **AI & Frontend Engineer**
 
-직접 겪은 불편을 서비스로 만들고, 실제 사용자가 쓰는 순간까지 책임집니다.
-
 ### [portfoliobyson.netlify.app](https://portfoliobyson.netlify.app)
 
-[![Email](https://img.shields.io/badge/business9498@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:business9498@gmail.com)
+[![Email](https://img.shields.io/badge/Email-business9498@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:business9498@gmail.com)
+
+<br>
+
+<p>
+<b>4,500명+</b> 혼자 만든 웹 서비스 누적 사용자
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<b>3개</b> Google Play 정식 출시 앱
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<b>13회</b> 공모전·학회 수상
+</p>
 
 </div>
 
+<br>
+
 ## About
 
-- **AI 코딩 도구(Claude Code)로 빠르게 만들고**, 무엇을 만들지와 결과가 맞는지는 직접 판단합니다.
-- 만든 것은 끝까지 내놓습니다. 혼자 만든 웹 서비스는 **약 4,500명**이 썼고, 앱 **3개를 Google Play에 정식 출시**했습니다(팀 프로젝트 1개 포함).
-- 출시 뒤에는 직접 매일 쓰고 데이터를 보며 계속 고칩니다.
-- 지금은 **SK SKALA 4기 AI 서비스 개발 과정**에서 현업 멘토링 팀 프로젝트의 백엔드 파트 리드로, LLM이 쓴 보고서를 근거로 검증하는 서비스를 만들고 있습니다.
+**불편함을 발견하면 직접 서비스로**
+- 수강신청 연습 사이트 **ClassPick** — 누적 약 4,500명 이용
+- 할 일 관리 앱 **PinTodo**, 커플 앱 **우리두리** — Google Play 출시
+- 메모 앱 **MEMME** — 6인 팀에서 프론트엔드 핵심 개발, Google Play · App Store 출시
+
+**출시 후에도 지속적인 개선**
+- **ClassPick** — GA로 이탈 지점을 분석해 버튼 위치를 조정하고 랭킹 모드를 추가, 평균 참여 시간 1분 → 4분 52초
+- **우리두리** — 연인과 매일 쓰며 출시 후에도 여행 탭·캘린더를 개편, v1.2.15까지 개선 (커밋 346개)
+- **PinTodo** — 매일 직접 쓰며 정식 출시 전까지 21번 업데이트, 오히려 불편했던 기능은 과감히 제거
+- **MoneyChat** — 2024년 첫 배포 후 2026년 v2.0.0까지 개편, AI가 금액을 지어낼 수 있던 조회 구조를 실제 데이터로 답하게 변경
+
+**Claude Code로 빠른 구현과 꼼꼼한 검증**
+- 아이디어를 빠르게 구현하고 출시하여 검증
+- 어떤 기능을 만들지 결정하고, 결과가 의도에 맞는지 검증하는 일은 직접
+
+<br>
 
 ## Featured Projects
 
 <table>
 <tr>
-<td width="72" align="center" valign="top"><img src="https://portfoliobyson.netlify.app/images/classpick.png" width="56" alt="ClassPick"></td>
-<td>
+<td width="50%" valign="top">
 
-### ClassPick · 수강신청 연습 시뮬레이터
-`개인` `1인 기획·개발·배포·운영` · 2026.02 —
+<img src="https://raw.githubusercontent.com/ganglike248/pinTodo/main/store/feature-1024x500.png" alt="PinTodo">
 
-로그인 대기, 흰 화면, 보안문자, 과목 마감까지 실제 수강신청 흐름을 그대로 재현한 웹 시뮬레이터. 모두가 같은 조건으로 기록을 겨루는 랭킹 도전 모드.
+### PinTodo
+**완료해야만 사라지는 할 일 알림 앱** · 개인 · 2026.10 —
 
-> 🏅 **누적 사용자 약 4,500명**(광고비 0원) · **평균 참여 시간 1분 → 4분 52초** · 이벤트 약 9.3만 건 · 에브리타임 스크랩 1,800개
+- **문제** 최신 안드로이드는 고정 알림도 지워져, 무심코 지우면 할 일을 잊게 됨
+- **한 일** 기획 → Claude Code로 개발 → 매일 써 보며 개선
+- **결과** 약 7주 만에 **Google Play 정식 출시**, 인스타그램 홍보 시작
 
-- GA 이벤트로 체험 버튼까지 가지 않고 떠나는 흐름을 찾아, 버튼을 위로 옮기고 체험 후 설정을 자동 복원
-- 과목마다 다른 마감 시각을 두고 남은 과목을 다시 예약하는 타이머로 실전처럼 하나씩 마감
-- 기록은 기기 시간이 아닌 Firestore 서버 시각과 보안 규칙으로 측정해 조작 차단
+[Google Play](https://play.google.com/store/apps/details?id=com.pintodo) · [GitHub](https://github.com/ganglike248/pinTodo)
 
-`React 19` `Vite` `Firebase` `Google Analytics` `Playwright` · [서비스](https://classpick.netlify.app/) · [GitHub](https://github.com/ganglike248/classPick)
+</td>
+<td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/ganglike248/Twogether/master/docs/screenshots/hero.png" alt="우리두리">
+
+### Twogether (우리두리)
+**커플 일정·추억·여행 공유 앱** · 개인 · 2025.01 —
+
+- **문제** 둘의 일정·기념일·여행 계획이 메신저와 메모장에 흩어져 있었음
+- **한 일** 웹·Android·iOS를 혼자 개발, 연인과 매일 쓰며 개편
+- **결과** **Google Play 출시**, 출시 후에도 v1.2.15까지 개선(커밋 346개)
+
+[Google Play](https://play.google.com/store/apps/details?id=com.wooridoori.twogether) · [서비스](https://twogether-206fb.web.app/) · [GitHub](https://github.com/ganglike248/Twogether)
 
 </td>
 </tr>
 <tr>
-<td width="72" align="center" valign="top"><img src="https://raw.githubusercontent.com/ganglike248/pinTodo/main/store/icon-512.png" width="56" alt="PinTodo"></td>
-<td>
+<td width="50%" valign="top">
 
-### PinTodo · 완료할 때까지 사라지지 않는 할 일 알림
-`개인` `1인 기획·출시·홍보` `AI로 개발` · 2026.10 — 운영 중
+<img src="https://raw.githubusercontent.com/ganglike248/classPick/main/docs/store/feature-graphic.png" alt="ClassPick">
 
-고정 알림까지 밀어서 지워지는 최신 안드로이드에서, 무심코 지운 알림과 함께 할 일을 잊던 불편을 직접 풀려고 만든 앱. 밀어서 지워도 다시 뜨고, [완료]를 눌러야만 사라집니다. 광고·로그인·서버 없이 모든 기능 무료.
+### ClassPick
+**수강신청 연습 시뮬레이터** · 개인 · 2026.02 —
 
-> 🏅 **첫 버전부터 약 7주 만에 Google Play 정식 출시**(비공개 테스트 통과) · 출시 전 21번 업데이트 · 인스타그램 게시물 12개·릴스 2편
+- **문제** 수강신청은 학기마다 한 번뿐이라, 처음 겪는 화면에 당황해도 미리 연습할 방법이 없었음
+- **한 일** 대기열·흰 화면·보안문자·마감까지 재현, 랭킹 모드 추가
+- **결과** 광고비 0원으로 **누적 약 4,500명**. GA로 이탈 지점을 찾아 **참여 시간 1분 → 4분 52초**
 
-- 구현은 Claude Code에 맡기고, 매일 직접 쓰며 불편을 찾아 고칠 방향을 정하는 데 집중
-- 직접 쓰다 발견한 문제 해결: Android 16에서 2주 넘게 고정한 할 일이 사라짐, 삼성 기기에서 위젯 갱신 누락
-- 실수에 대비해 넣은 '되돌리기' 알림이 오히려 알림을 늘려 제거. 기능보다 '완료해야만 사라짐'이라는 핵심을 우선
+[서비스](https://classpick.netlify.app/) · [GitHub](https://github.com/ganglike248/classPick)
 
-`Kotlin` `Jetpack Compose` `AlarmManager` `RemoteViews 위젯` `JUnit` · [Google Play](https://play.google.com/store/apps/details?id=com.pintodo) · [GitHub](https://github.com/ganglike248/pinTodo)
+</td>
+<td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/ganglike248/MoneyChat/main/images/features/feature_graphic.png" alt="MoneyChat">
+
+### MoneyChat
+**대화로 기록하는 AI 가계부** · 개인 · 2024.09 —
+
+- **문제** 가계부는 지출 하나 기록하는 데 입력할 칸이 많았음
+- **한 일** "점심 8000"이라고 쓰면 GPT가 항목·금액을 정리. 금액 조회는 AI 대신 실제 데이터로 답하게 바꿈
+- **결과** **생성형 AI 활용 사례 공모전 최우수상(전체 2위)**, 연합 페스티발 AI·DX 부문 우수상
+
+[서비스](https://moneychat-3155a.web.app/) · [GitHub](https://github.com/ganglike248/MoneyChat)
 
 </td>
 </tr>
 <tr>
-<td width="72" align="center" valign="top"><img src="https://portfoliobyson.netlify.app/images/twogether.png" width="56" alt="우리두리"></td>
-<td>
+<td width="50%" valign="top">
 
-### 우리두리 · 커플 일정·추억·여행 공유 앱
-`개인` `1인 기획·개발·배포` · 2025.01 — 운영 중
+<img src="https://memme-landing.kro.kr/ogImage.png" alt="MEMME">
 
-둘이 쓰려고 만든 커플 캘린더를 매일 직접 쓰며 키운 커플 라이프 앱. 공유 캘린더, 기념일 D-day, 추억 타임라인, 여행 플래너, 우리 지도, 봉인 편지함.
+### MEMME
+**메신저처럼 기록하는 메모 앱** · 팀 6인 · 2026.02 — 08
 
-> 🏅 **Google Play 정식 출시** · **웹(PWA) · Android · iOS 3개 플랫폼** · 출시 뒤에도 매일 쓰며 v1.2.15까지 개편(커밋 346개)
+- **역할** 프론트엔드 핵심 개발, Android 빌드·배포 담당
+- **결과** **Google Play · App Store 정식 출시**, 팀 프론트엔드 커밋의 **84%(289개)** 작성
 
-- 기획부터 Firebase 서버리스 백엔드, 네이티브 앱 빌드, 스토어 출시까지 혼자 담당
-- 실사용 피드백으로 일차별 일정과 예산을 함께 관리하는 여행 기능 추가
-- 출시 뒤 개편에서는 새 기능보다, 매일 쓰며 막히던 기존 화면(여행 탭·캘린더)의 불편을 먼저 해결
-- AI 보안 감사로 찾은, 초대 코드 없이 다른 커플에 합류할 수 있던 구멍을 서버 검증으로 차단
-
-`React 19` `Capacitor 8` `Firebase` `Cloud Functions` `FCM` · [서비스](https://twogether-206fb.web.app/) · [GitHub](https://github.com/ganglike248/Twogether)
+[App Store](https://apps.apple.com/kr/app/memme/id6782914456) · [Google Play](https://play.google.com/store/apps/details?id=com.memme) · [GitHub](https://github.com/MemoryMe-offical/MEMME-FE)
 
 </td>
-</tr>
-<tr>
-<td width="72" align="center" valign="top"><img src="https://portfoliobyson.netlify.app/images/memme.png" width="56" alt="MEMME"></td>
-<td>
+<td width="50%" valign="top">
 
-### MEMME · 생각나면 그냥 던지는 메모 앱
-`팀 6인` `프론트엔드 핵심 개발 · Android 배포` · 2026.02 — 2026.08
+### AI-RAG (AI 투자 평가 에이전트)
+**LangGraph 멀티 에이전트** · SKALA 팀 · 2026.09 — 10
 
-메신저에 말하듯 빠르게 기록하고, 나중에 보드와 노트로 정리하는 메모 앱.
+- **역할** 시장성·경쟁사·투자 판단 에이전트, Supervisor 확장
+- **판단** LLM은 점수를 제안만 하고 확정은 코드가 함. 최대 12점 흔들리던 채점을 3회 중앙값으로 안정화
+- **결과** 20개사 자동 평가, 검색 정확도 **MRR 0.923**
 
-> 🏅 **Google Play · App Store 정식 출시** · **팀 프론트엔드 커밋의 84%(289개)** 작성
-
-- React Native 하나의 코드로 두 스토어에 출시, 본인은 Android 빌드·배포 담당
-- 타임라인, 보드·노트 정리, 통합 검색, 다른 앱에서 공유한 링크를 모으는 인박스 등 핵심 화면 개발
-- 앱을 다시 켜면 로그인이 풀리던 문제를 공통 인증 계층으로 해결
-
-`React Native` `TypeScript` `React Navigation` `Kotlin 네이티브 모듈` · [소개](https://memme-landing.kro.kr/) · [App Store](https://apps.apple.com/kr/app/memme/id6782914456) · [Google Play](https://play.google.com/store/apps/details?id=com.memme) · [GitHub](https://github.com/MemoryMe-offical/MEMME-FE)
-
-</td>
-</tr>
-<tr>
-<td width="72" align="center" valign="top"><img src="https://portfoliobyson.netlify.app/images/moneychat.png" width="56" alt="MoneyChat"></td>
-<td>
-
-### MoneyChat · 대화로 기록하는 AI 가계부
-`개인` `1인 풀스택` · 2024.09 — 2026.10
-
-"점심 8000"처럼 말하듯 입력하면 AI가 항목·카테고리·금액을 정리하고 소비 피드백을 주는 가계부 챗봇.
-
-> 🏅 **생성형 AI 활용 사례 공모전 최우수상**(전체 2위) · **연합 페스티발 AI·DX 부문 우수상** · 2024.12 배포 뒤 v2.0.0까지 개편
-
-- 프론트엔드부터 서버, LLM 연동까지 혼자 개발
-- 조회 질문은 AI 대신 앱이 실제 데이터로 답하게 바꿔 금액을 지어내는 문제 차단
-- 소비 분석에는 원본 대신 월간 집계만 보내 비용과 개인정보 노출 감소
-
-`React` `Node.js` `Express` `OpenAI API` `Firebase` `PWA` · [서비스](https://moneychat-3155a.web.app/) · [GitHub](https://github.com/ganglike248/MoneyChat)
-
-</td>
-</tr>
-<tr>
-<td width="72" align="center" valign="top">🤖</td>
-<td>
-
-### AI 투자 평가 에이전트 · AI 반도체 스타트업 평가 멀티 에이전트
-`SK SKALA 4기 팀` `시장성·경쟁사·투자 판단 에이전트 · Supervisor 확장` · 2026.09 — 2026.10
-
-AI 반도체 스타트업 20개사의 문서와 시장 보고서를 RAG로 검색해 100점 만점으로 채점하고, 투자 보고서까지 만드는 LangGraph 멀티 에이전트.
-
-> 🏅 **20개사 자동 평가** · **검색 정확도 MRR 0.923**(단일 모델보다 높음) · 보고서 품질 검사 11개 항목 통과
-
-- LLM은 점수와 근거만 제안하고 계산·판정은 코드가 하도록 나눠, 최대 12점 흔들리던 채점을 3회 중앙값으로 안정화
-- 근거가 부족하면 다시 조사시키고, 보고서 품질(근거·중립성·편향)이 미달이면 재작성하는 Supervisor
-- 검색 API 한도 초과가 '자료 없음'으로 기록되던 문제를 실행 로그에서 찾아 오류와 자료 부족을 구분
-
-`Python` `LangGraph` `RAG (FAISS)` `OpenAI API` · [GitHub](https://github.com/SKALA-ULSAN-4-3/AI-RAG)
+[GitHub](https://github.com/SKALA-ULSAN-4-3/AI-RAG)
 
 </td>
 </tr>
@@ -143,46 +139,80 @@ AI 반도체 스타트업 20개사의 문서와 시장 보고서를 RAG로 검�
 <summary><b>More Projects</b></summary>
 <br>
 
-| 프로젝트 | 내용 | 성과 | 기간 |
-|---|---|---|---|
-| [새로고침(F5)](https://github.com/ganglike248/Reload_F5) | 폐기물 수거부터 업사이클링 판매까지 잇는 자원 순환 플랫폼. 웹 쇼핑·장바구니·결제·수거 신청 담당 | **캡스톤디자인 우수상 · 학회 논문 은상 · 코드 인사이트 챌린지 우수상** | 2024.09 — 2025.06 · 팀 4인 |
-| [동아리 출석 관리](https://github.com/ganglike248/likelion_att) | 멋쟁이사자처럼 운영 도구. 학교 대표로 시작해 프론트엔드 전체 담당 | **45명 · 9개월 실사용**, 세션 출석 체크 **5분 → 2분** | 2025.03 — 2025.12 · 팀 2인 |
-| [쉼표(Comma)](https://github.com/ganglike248/comma) | 문장마다 감정을 색으로 칠하는 AI 일기 앱. 감정 하이라이트 에디터와 AI 피드백 화면 담당 | 2주 해커톤 안에 **데모 완성** | 2025.08 — 2025.09 · 해커톤 4인 |
-| [우리동네 영양사](https://github.com/ganglike248/Nutrihood) | AI 식단 도시락 주간 구독 웹. 첫 팀 프로젝트에서 식단 선택부터 결제까지 주문 흐름 담당 | 1년 뒤 같은 코드를 **직접 리메이크** | 2024.07 — 2024.08 · 해커톤 5인 |
-| [ESS 배터리 수명 예측](https://github.com/ganglike248/ess-battery-project) | 초기 100사이클 데이터로 550사이클을 못 버틸 셀을 미리 골라내는 모델 | 기준선 재보정 시 **정확도 0.44 → 0.90** | 2026.10 · SKALA 개인 |
-| [SKALA Weather](https://skala-vue-smoky.vercel.app) | 위치 기반 실시간 날씨 대시보드. 교재 실습을 실제 날씨 API 기반으로 확장 | 하루 만에 **Vercel 배포**, 과정에서 발표 | 2026.08 · SKALA 개인 |
+| 프로젝트 | 한 줄 | 결과 |
+|---|---|---|
+| [새로고침(F5)](https://github.com/ganglike248/Reload_F5) | 폐기물 수거·업사이클링 판매 플랫폼, 웹 쇼핑·결제 담당 (팀 4인) | 캡스톤디자인 우수상 · 학회 논문 은상 · 코드 인사이트 챌린지 우수상 |
+| [동아리 출석 관리](https://github.com/ganglike248/likelion_att) | 멋쟁이사자처럼 운영 도구, 프론트엔드 전체 담당 (팀 2인) | 45명이 9개월 실사용, 세션 출석 체크 5분 → 2분 |
+| [쉼표(Comma)](https://github.com/ganglike248/comma) | 문장마다 감정을 색으로 칠하는 AI 일기 앱 (해커톤 4인) | 2주 안에 데모 완성 |
+| [ESS 배터리 수명 예측](https://github.com/ganglike248/ess-battery-project) | 초기 100사이클로 단수명 셀을 골라내는 모델 (SKALA 개인) | 기준선 재보정으로 정확도 0.44 → 0.90 |
 
 </details>
 
-## Tech Stack
-
-| 분야 | 기술 |
-|---|---|
-| Frontend · App | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
-| AI | ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/RAG_(FAISS)-0467DF?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) |
-| Backend · Infra | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Cloud Functions](https://img.shields.io/badge/Cloud_Functions-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) |
-| Analytics | ![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white) ![Firebase Analytics](https://img.shields.io/badge/Firebase_Analytics-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
-
-## Awards & Activities
-
-**수상 13회** 중 주요 수상
-
-- 2026.02 · 생성형 AI 활용 사례 공모전 **최우수상** — MoneyChat, 전체 2위
-- 2025.11 · 지역혁신 인재양성 연합 페스티발 **우수상** — MoneyChat, AI·DX 부문
-- 2025.11 · 코드 인사이트 챌린지 **우수상** — 새로고침(F5), PT 부문
-- 2025.06 · 캡스톤디자인 작품 발표회 **우수상** — 새로고침(F5)
-- 2025.06 · 한국정보기술학회 하계 학술대회 **은상** — 자원 재활용 플랫폼 논문
-- 2024.11 · 한국정보기술학회 추계 학술대회 **동상** — 표절 탐지 성능 비교 논문
-
-**교육 · 활동**
-
-- 2026.07 — 2026.12 · **SK SKALA 4기** AI 서비스 개발 과정
-- 2024.03 — 2025.12 · **멋쟁이사자처럼 대학** — 부원으로 시작해 13기 계명대 학교 대표로 45명 운영·교육 총괄
-- 2025.04 — 2025.07 · **코드클럽 SW교육기부단** — 초등학생 약 100명 블록 코딩 교육, 커리큘럼 기획
-
-<div align="center">
 <br>
 
-**더 자세한 이야기는 [포트폴리오 사이트](https://portfoliobyson.netlify.app)에서 볼 수 있습니다.**
+## Now
+
+**SK SKALA 4기 팀 프로젝트 ZIPY** · 백엔드 파트 리드 · 2026.10 — (12월 최종 발표)
+
+근거가 검증된 경쟁 분석 보고서를 만드는 LLM 서비스. 서버 3개 구조 설계, LLM 검증 로직, 직접 제안한 미팅 음성 연습 기능을 맡음
+
+`FastAPI` `PostgreSQL` `LangGraph` `OpenAI API`
+
+<br>
+
+## Tech Stack
+
+<table>
+<tr><td width="170"><b>Frontend · App</b></td><td><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"> <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor"> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"></td></tr>
+<tr><td width="170"><b>Backend · Infra</b></td><td><img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"> <img src="https://img.shields.io/badge/Cloud_Functions-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud Functions"> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"></td></tr>
+<tr><td width="170"><b>AI</b></td><td><img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API"> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph"> <img src="https://img.shields.io/badge/RAG_(FAISS" alt="RAG">-0467DF?style=flat-square) <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"></td></tr>
+<tr><td width="170"><b>Data · Test</b></td><td><img src="https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white" alt="Google Analytics"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"></td></tr>
+</table>
+
+<br>
+
+## Awards
+
+**총 13회 수상**
+
+- 2026.02 · 생성형 AI 활용 사례 공모전 **최우수상** (전체 2위) — MoneyChat
+- 2026.01 · 풀리캠퍼스 활용 챌린지 **장려상**
+- 2026.01 · 인성교육 프로그램 참여 수기 공모전 **최우수상**
+- 2025.12 · 코드클럽 SW교육기부단 우수동아리 **이사장상**
+- 2025.11 · 코드 인사이트 챌린지 PT 부문 **우수상** — 새로고침(F5)
+- 2025.11 · 지역혁신 인재양성 연합 페스티발 AI·DX 산출물 부문 **우수상** — MoneyChat
+- 2025.11 · 지역혁신 인재양성 연합 페스티발 창업아이디어 부문 **우수상**
+- 2025.10 · 동산도서관 자원공유 멘토링 공모전 **최우수상** — 코딩 교육 커리큘럼
+- 2025.10 · 칠성야시장 SNS콘텐츠 공모전 사진 부문 **인기상**
+- 2025.06 · 캡스톤디자인 작품 발표회 **우수상** — 새로고침(F5)
+- 2025.06 · 한국정보기술학회 하계종합학술대회 **은상** — 자원 재활용 플랫폼 논문
+- 2024.11 · 한국정보기술학회 추계종합학술대회 **동상** — 표절 탐지 성능 비교 논문
+- 2024.11 · 4차 산업혁명 인재양성 공유·협업 페스티발 ICT솔루션 부문 **우수상**
+
+<br>
+
+## Activities & Education
+
+- 2026.07 — 2026.12 · **SK SKALA 4기** AI 서비스 개발 과정 — 현업 멘토링 팀 프로젝트 백엔드 파트 리드
+- 2024.03 — 2025.12 · **멋쟁이사자처럼 대학** — 부원으로 시작해 13기 계명대 학교 대표, 45명 운영·교육 총괄
+- 2025.04 — 2025.07 · **코드클럽 SW교육기부단** — 초등학생 약 100명 블록 코딩 교육, 커리큘럼 설계
+- 2024.08 — 2025.04 · **어르신 IT 교육 보조 봉사** — 컴퓨터 기초·스마트폰 AI 활용 교육 (30시간)
+- 2024.03 — 2025.08 · **대구경북 대학생 연합 사진동아리 .ZIP** — 출사
+
+<br>
+
+## Certificates
+
+- 프로그래머스 **PCCE (Python) Lv.3** · 2024.08
+- **AICE Basic** · 2024.07
+- 디지털정보활용능력 **DIAT MASTER** · 2025.05
+- **컴퓨터활용능력 2급** · 2021.06
+- **TOEIC Speaking IM3** · 2026.03
+
+<br>
+
+<div align="center">
+
+**프로젝트별 자세한 이야기는 [포트폴리오 사이트](https://portfoliobyson.netlify.app)에서 볼 수 있음**
 
 </div>
