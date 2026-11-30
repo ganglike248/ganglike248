@@ -41,6 +41,25 @@
 </td>
 </tr>
 <tr>
+<td width="72" align="center" valign="top"><img src="https://raw.githubusercontent.com/ganglike248/pinTodo/main/store/icon-512.png" width="56" alt="PinTodo"></td>
+<td>
+
+### PinTodo · 완료할 때까지 사라지지 않는 할 일 알림
+`개인` `1인 기획·개발·배포·홍보` · 2026.10 — 운영 중
+
+밀어서 지워도 다시 뜨고, [완료]를 눌러야만 사라지는 안드로이드 할 일 앱. 광고·로그인·서버 없이 모든 기능 무료.
+
+> 🏅 **Google Play 정식 출시**(비공개 테스트 통과) · **두 달간 21개 버전 배포** · 인스타그램 게시물 12개·릴스 2편 직접 제작
+
+- Android 14부터 밀어서 지워지는 고정 알림을, 삭제 순간을 감지해 즉시 다시 띄우는 방식으로 다시 고정
+- Android 16이 14일 넘은 알림을 로그만 남기고 무시하는 동작을 찾아, 오래 고정한 할 일이 사라지던 문제 해결
+- 홍보물은 HTML 템플릿과 헤드리스 Chrome으로 자동 렌더링해, 앱이 바뀌어도 같은 틀로 바로 다시 제작
+
+`Kotlin` `Jetpack Compose` `AlarmManager` `RemoteViews 위젯` `JUnit` · [Google Play](https://play.google.com/store/apps/details?id=com.pintodo) · [GitHub](https://github.com/ganglike248/pinTodo)
+
+</td>
+</tr>
+<tr>
 <td width="72" align="center" valign="top"><img src="https://portfoliobyson.netlify.app/images/memme.png" width="56" alt="MEMME"></td>
 <td>
 
@@ -137,7 +156,7 @@ AI 반도체 스타트업 20개사의 문서와 시장 보고서를 RAG로 검�
 
 | 분야 | 기술 |
 |---|---|
-| Frontend | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
+| Frontend | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
 | AI | ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/RAG_(FAISS)-0467DF?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) |
 | Backend · Infra | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Cloud Functions](https://img.shields.io/badge/Cloud_Functions-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) |
 | Analytics | ![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white) ![Firebase Analytics](https://img.shields.io/badge/Firebase_Analytics-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
