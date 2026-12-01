@@ -55,7 +55,7 @@
 **완료해야만 사라지는 할 일 알림 앱** · 개인 · 2026.10 —
 
 - **문제** 최신 안드로이드는 고정 알림도 지워져, 무심코 지우면 할 일을 잊게 됨
-- **한 일** 기획 → Claude Code로 개발 → 매일 써 보며 개선
+- **과정** 기획 → Claude Code로 개발 → 매일 써 보며 개선
 - **결과** 약 7주 만에 **Google Play 정식 출시**, 인스타그램 홍보 시작
 
 [Google Play](https://play.google.com/store/apps/details?id=com.pintodo) · [GitHub](https://github.com/ganglike248/pinTodo)
@@ -69,7 +69,7 @@
 **커플 일정·추억·여행 공유 앱** · 개인 · 2025.01 —
 
 - **문제** 둘의 일정·기념일·여행 계획이 메신저와 메모장에 흩어져 있었음
-- **한 일** 웹·Android·iOS를 혼자 개발, 연인과 매일 쓰며 개편
+- **과정** 웹·Android·iOS를 혼자 개발, 연인과 매일 쓰며 개편
 - **결과** **Google Play 출시**, 출시 후에도 v1.2.15까지 개선(커밋 346개)
 
 [Google Play](https://play.google.com/store/apps/details?id=com.wooridoori.twogether) · [서비스](https://twogether-206fb.web.app/) · [GitHub](https://github.com/ganglike248/Twogether)
@@ -85,7 +85,7 @@
 **수강신청 연습 시뮬레이터** · 개인 · 2026.02 —
 
 - **문제** 수강신청은 학기마다 한 번뿐이라, 처음 겪는 화면에 당황해도 미리 연습할 방법이 없었음
-- **한 일** 대기열·흰 화면·보안문자·마감까지 재현, 랭킹 모드 추가
+- **과정** 대기열·흰 화면·보안문자·마감까지 재현, 랭킹 모드 추가
 - **결과** 광고비 0원으로 **누적 약 4,500명**. GA로 이탈 지점을 찾아 **참여 시간 1분 → 4분 52초**
 
 [서비스](https://classpick.netlify.app/) · [GitHub](https://github.com/ganglike248/classPick)
@@ -99,7 +99,7 @@
 **대화로 기록하는 AI 가계부** · 개인 · 2024.09 —
 
 - **문제** 가계부는 지출 하나 기록하는 데 입력할 칸이 많았음
-- **한 일** "점심 8000"이라고 쓰면 GPT가 항목·금액을 정리. 금액 조회는 AI 대신 실제 데이터로 답하게 바꿈
+- **과정** "점심 8000"이라고 쓰면 GPT가 항목·금액을 정리. 금액 조회는 AI 대신 실제 데이터로 답하게 바꿈
 - **결과** **생성형 AI 활용 사례 공모전 최우수상(전체 2위)**, 연합 페스티발 AI·DX 부문 우수상
 
 [서비스](https://moneychat-3155a.web.app/) · [GitHub](https://github.com/ganglike248/MoneyChat)
@@ -115,7 +115,7 @@
 **메신저처럼 기록하는 메모 앱** · 팀 6인 · 2026.02 — 08
 
 - **역할** 프론트엔드 핵심 개발, Android 빌드·배포 담당
-- **결과** **Google Play · App Store 정식 출시**, 팀 프론트엔드 커밋의 **84%(289개)** 작성
+- **결과** **Google Play · App Store 정식 출시**
 
 [App Store](https://apps.apple.com/kr/app/memme/id6782914456) · [Google Play](https://play.google.com/store/apps/details?id=com.memme) · [GitHub](https://github.com/MemoryMe-offical/MEMME-FE)
 
@@ -165,7 +165,7 @@
 <table>
 <tr><td width="170"><b>Frontend · App</b></td><td><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"> <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor"> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"></td></tr>
 <tr><td width="170"><b>Backend · Infra</b></td><td><img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"> <img src="https://img.shields.io/badge/Cloud_Functions-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud Functions"> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"></td></tr>
-<tr><td width="170"><b>AI</b></td><td><img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API"> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph"> <img src="https://img.shields.io/badge/RAG_(FAISS" alt="RAG">-0467DF?style=flat-square) <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"></td></tr>
+<tr><td width="170"><b>AI</b></td><td><img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API"> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph"><img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"></td></tr>
 <tr><td width="170"><b>Data · Test</b></td><td><img src="https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white" alt="Google Analytics"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"></td></tr>
 </table>
 
@@ -213,6 +213,6 @@
 
 <div align="center">
 
-**프로젝트별 자세한 이야기는 [포트폴리오 사이트](https://portfoliobyson.netlify.app)에서 볼 수 있음**
+**프로젝트별 자세한 이야기는 [포트폴리오 사이트](https://portfoliobyson.netlify.app)에서 확인해주세요**
 
 </div>
